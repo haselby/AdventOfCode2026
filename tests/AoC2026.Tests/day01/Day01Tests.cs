@@ -5,8 +5,27 @@ namespace AoC2026.Tests.day01;
 public sealed class Day01Tests
 {
     private const string SampleInput = """
-        example line 1
-        example line 2
+        57
+        57
+        55
+        57
+        76
+        78
+        57
+        45
+        43
+        78
+        43
+        76
+        43
+        78
+        57
+        45
+        57
+        76
+        43
+        43
+        76
         """;
 
     [Fact]
@@ -16,7 +35,7 @@ public sealed class Day01Tests
 
         string result = solver.SolvePart1(SampleInput);
 
-        Assert.Equal("2", result);
+        Assert.Equal("186276", result);
     }
 
     [Fact]
