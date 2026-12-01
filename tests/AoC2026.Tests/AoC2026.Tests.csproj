@@ -18,4 +18,8 @@
     <Using Include="Xunit" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\AoC2026\AoC2026.csproj" />
+  </ItemGroup>
+
 </Project>
