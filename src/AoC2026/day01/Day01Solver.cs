@@ -9,7 +9,11 @@ public sealed class Day01Solver : ISolver
     public string SolvePart1(string input)
     {
         string[] lines = ParseLines(input);
-        return lines.Length.ToString();
+        IDAnalyzer iDAnalyzer = new(lines);
+        iDAnalyzer.LoadInput();
+        iDAnalyzer.PrintIdCounter();
+        //iDAnalyzer.GetIdWithMaxOccurrences();
+        return iDAnalyzer.GetTopThreeIdsWithMaxOccurrences().ToString();
     }
 
     public string SolvePart2(string input)
