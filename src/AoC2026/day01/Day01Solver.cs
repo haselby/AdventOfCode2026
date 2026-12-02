@@ -19,7 +19,9 @@ public sealed class Day01Solver : ISolver
     public string SolvePart2(string input)
     {
         string[] lines = ParseLines(input);
-        return lines.Length.ToString();
+        IDAnalyzer iDAnalyzer = new(lines);
+        iDAnalyzer.LoadInput();
+        return iDAnalyzer.GetThreeLeastCommonIds().ToString();
     }
 
     private static string[] ParseLines(string input) =>

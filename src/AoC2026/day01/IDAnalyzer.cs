@@ -58,7 +58,22 @@ public class IDAnalyzer
 
         foreach (var id in topThreeIds)
         {
-            Console.WriteLine("Top Three ID Key = {0}, Value = {1}", id, idCounter[id]);
+            Console.WriteLine("Top Three ID Keys = {0}, Value = {1}", id, idCounter[id]);
+        }
+
+        return topThreeIds[0] * topThreeIds[1] * topThreeIds[2];
+    }
+        public int GetThreeLeastCommonIds()
+    {
+        List<int> topThreeIds = idCounter
+        .OrderBy(kvp => kvp.Value) // Sort by value lowest to highest
+        .Take(3)                             // Grab the first 3 entries
+        .Select(kvp => kvp.Key)              // Extract just the keys
+        .ToList();                           // Execute into a List<string>
+
+        foreach (var id in topThreeIds)
+        {
+            Console.WriteLine("Three Least Common IDs Key = {0}, Value = {1}", id, idCounter[id]);
         }
 
         return topThreeIds[0] * topThreeIds[1] * topThreeIds[2];

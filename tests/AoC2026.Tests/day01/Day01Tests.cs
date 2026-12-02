@@ -45,6 +45,6 @@ public sealed class Day01Tests
 
         string result = solver.SolvePart2(SampleInput);
 
-        Assert.Equal("2", result);
+        Assert.Equal("193050", result);
     }
 }
