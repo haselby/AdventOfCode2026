@@ -9,7 +9,9 @@ public sealed class Day02Solver : ISolver
     public string SolvePart1(string input)
     {
         string[] lines = ParseLines(input);
-        return lines.Length.ToString();
+        char[] robotProgram = lines[0].ToCharArray();
+        Robot robot = new('r', robotProgram);
+        return robot.CalculateTotalDistance().ToString();
     }
 
     public string SolvePart2(string input)
